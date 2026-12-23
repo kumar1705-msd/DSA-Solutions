@@ -3,14 +3,9 @@ class Solution {
          boolean isincre=true;
 	    boolean isdecre=true;
 	    for(int i=0;i<nums.length-1;i++){
-	        for(int j=i+1;j<nums.length;j++){
-	            if(nums[i]<nums[j]){
-	                isdecre=false;
-	            }
-	            else if(nums[i]>nums[j]){
-	                isincre=false;
-	            }
-	    }}
+	            if(nums[i]<nums[i+1])isdecre=false;
+	            else if(nums[i]>nums[i+1])isincre=false;
+	    }
 	    if(isincre|| isdecre)
 	    	return true;
 	    else return false;
